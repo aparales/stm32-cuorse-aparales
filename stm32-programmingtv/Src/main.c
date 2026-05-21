@@ -24,23 +24,6 @@
 
 int main(void)
 {
-int a = 10;
-    int b = 5;
-
-    int suma;
-    int resta;
-    int multiplicacion;
-    int division;
-
-    suma = a + b;
-    resta = a - b;
-    multiplicacion = a * b;
-    division = a / b;
-
-    printf ("Suma: %d\n", suma) ;
-    printf ("Resta: %d\n", resta);
-    printf ("Multiplicacion: %d\n", multiplicacion);
-    printf ("Division: %d\n", division);
 
     while(1)
     {
